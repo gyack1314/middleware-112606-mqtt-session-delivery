@@ -1,0 +1,13 @@
+[
+  "connect",
+  "disconnect",
+  "inspect",
+  "out_comp",
+  "out_rec",
+  "outgoing",
+  "publish",
+  "release",
+  "restart",
+  "subscribe",
+  "tick"
+]

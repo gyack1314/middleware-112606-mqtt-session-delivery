@@ -1,0 +1,17 @@
+{"at":0,"kind":"connect","record":{"client":"dev","conn":"d1","clean":true,"expires":20,"window":1}}
+{"at":0,"kind":"connect","record":{"client":"watch","conn":"w1","clean":true,"expires":20,"window":1}}
+{"at":0,"kind":"subscribe","record":{"conn":"w1","topic":"motion"}}
+{"at":1,"kind":"publish","record":{"conn":"d1","pid":4,"topic":"motion","payload":"pulse"}}
+{"at":2,"kind":"disconnect","record":{"conn":"d1"}}
+{"at":3,"kind":"restart","record":{}}
+{"at":4,"kind":"connect","record":{"client":"dev","conn":"d2","clean":false,"expires":20,"window":1}}
+{"at":5,"kind":"publish","record":{"conn":"d2","pid":4,"topic":"motion","payload":"pulse","dup":true}}
+{"at":6,"kind":"release","record":{"conn":"d2","pid":4}}
+{"at":7,"kind":"release","record":{"conn":"d1","pid":4}}
+{"at":8,"kind":"outgoing","record":{"conn":"w1","pid":4,"message":"pulse"}}
+{"at":9,"kind":"disconnect","record":{"conn":"w1"}}
+{"at":10,"kind":"connect","record":{"client":"watch","conn":"w2","clean":false,"expires":20,"window":1}}
+{"at":11,"kind":"out_rec","record":{"conn":"w2","pid":4}}
+{"at":12,"kind":"release","record":{"conn":"d2","pid":4}}
+{"at":13,"kind":"out_comp","record":{"conn":"w2","pid":4}}
+{"at":14,"kind":"inspect","record":{"client":"watch"}}
